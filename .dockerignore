@@ -1,0 +1,8 @@
+vendor/
+data/
+node_modules/
+.git/
+tests/
+composer.phar
+*.db
+.phpunit.result.cache

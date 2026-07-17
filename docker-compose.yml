@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  tasker:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./data:/var/www/html/data
+    environment:
+      - DB_PATH=/var/www/html/data/tasks.db
+    restart: unless-stopped
